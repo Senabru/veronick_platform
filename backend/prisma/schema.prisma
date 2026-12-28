@@ -1,0 +1,72 @@
+enum Role {
+  // fields withheld
+}
+
+enum TxDirection {
+  // fields withheld
+}
+
+enum TxStatus {
+  // fields withheld
+}
+
+enum Operator {
+  // fields withheld
+}
+
+enum CommissionStatus {
+  // fields withheld
+}
+
+enum WhatsAppEventStatus {
+  // fields withheld
+}
+
+enum OrderStatus {
+  // fields withheld
+}
+
+enum PaymentPlan {
+  // fields withheld
+}
+
+enum ReceiptStatus {
+  // fields withheld
+}
+
+model User {
+  // fields withheld
+}
+
+model DeviceSession {
+  // fields withheld
+}
+
+model AdminDeviceBinding {
+  // fields withheld
+}
+
+model Product {
+  // fields withheld
+}
+
+model Order {
+  // fields withheld
+}
+
+model Transaction {
+  // fields withheld
+}
+
+model Commission {
+  // fields withheld
+}
+
+model WhatsAppEvent {
+  // fields withheld
+}
+
+model PaymentReceipt {
+  // fields withheld
+}
+
